@@ -30,7 +30,7 @@ dependencies {
       because("previous versions have a vulnerability impacting this application")
     }
   }
-  implementation("org.json:json:20260814")
+  implementation("org.json:json:20261213")
   implementation("com.fasterxml.jackson.core:jackson-annotations:2.22")
   implementation("com.fasterxml.jackson.core:jackson-databind:2.22.4")
   implementation("com.fasterxml.jackson.core:jackson-core:2.22.4")
